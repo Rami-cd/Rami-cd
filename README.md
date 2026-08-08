@@ -54,7 +54,7 @@
 ### 🤖 Axiom — Autonomous Multi-Agent System  
 🔗 https://github.com/Rami-cd/Learning-Agents/tree/main/Axiom/Axiom
 
-- Designed **8-agent orchestration system**
+- Designed **multi-agent orchestration system**
 - Built custom **DAG execution engine**
 - End-to-end ML pipeline generation (EDA → reporting)
 - No external frameworks — fully custom architecture
